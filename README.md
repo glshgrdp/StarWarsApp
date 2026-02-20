@@ -21,6 +21,11 @@ Bu proje, Star Wars evrenindeki yıldız gemilerini listeleyen, arama yapılmas�
 2. Terminali açın ve proje klasörüne gidin.
 3. Gerekli paketleri yüklemek için:
    ```bash
-   npm install
+
+npm install
 
    NOT: "Projede kullanılan dış görsel servisinin (visualguide) tarayıcılar tarafından 'güvenli değil' olarak işaretlenmesi ve bazı gemi ID'lerinin uyuşmaması nedeniyle, kullanıcı deneyimini (UX) korumak adına tüm gemiler için yüksek kaliteli ve yerel bir görsel (falcon.jpg) kullanılmıştır."
+
+
+
+   
